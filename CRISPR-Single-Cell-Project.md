@@ -1,0 +1,23 @@
+# Using a Somatic Variant Caller
+1. Obtain .fastq files = read-level data from sequencing
+2. Turn into .bam files = aligned to reference (usually hg19)
+3. Use tumor .bam file and a matched normal .bam file to call somatic variants; if no matched normal, use panel-of-normals
+4. Post-process somatic variants through pipeline
+
+# Gaudelli Dataset
+Completed:
+(15) Name=SRR11307672.vcf.sh
+...
+(30) Name=SRR11307687.vcf.sh
+...
+(63) Name=SRR11307720.vcf.sh
+...
+
+
+Failed:
+Name=SRR11307677.vcf.sh
+Name=SRR11307709.vcf.sh
+Name=SRR11307711.vcf.sh 
+
+
+
