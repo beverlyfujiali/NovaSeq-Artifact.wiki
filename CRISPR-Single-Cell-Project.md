@@ -5,13 +5,13 @@
 4. Post-process somatic variants through pipeline
 
 # Gaudelli Dataset
-Completed:
-(15) Name=SRR11307672.vcf.sh
-...
-(30) Name=SRR11307687.vcf.sh
-...
-(63) Name=SRR11307720.vcf.sh
-...
+* Completed:
+* (15) Name=SRR11307672.vcf.sh
+* ...
+* (30) Name=SRR11307687.vcf.sh
+* ...
+* (63) Name=SRR11307720.vcf.sh
+* ...
 
 
 Failed:
