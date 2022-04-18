@@ -5,19 +5,30 @@
 4. Post-process somatic variants through pipeline
 
 # Gaudelli Dataset
-* Completed:
-* (15) Name=SRR11307672.vcf.sh
-* ...
-* (30) Name=SRR11307687.vcf.sh
-* ...
-* (63) Name=SRR11307720.vcf.sh
-* ...
+Completed (14 April 2022):\
+* (15) Name=SRR11307672.vcf.sh\
+...\
+* (30) Name=SRR11307687.vcf.sh\
+...\
+* (63) Name=SRR11307720.vcf.sh\
+...\
 
+Failed (14 April 2022):\
+* Name=SRR11307677.vcf.sh
+* Name=SRR11307709.vcf.sh
+* Name=SRR11307711.vcf.sh 
 
-Failed:
-Name=SRR11307677.vcf.sh
-Name=SRR11307709.vcf.sh
-Name=SRR11307711.vcf.sh 
+Completed (14 April 2022):\
+* (15) Name=SRR11307672.vcf.sh\
+...\
+* (30) Name=SRR11307687.vcf.sh\
+...\
+* (63) Name=SRR11307720.vcf.sh\
+...\
+
+Running (18 April 2022):\
+* Short Partition: 64 ~ 80
+* Park Partition: 80 ~ 150
 
 
 
